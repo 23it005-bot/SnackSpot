@@ -61,7 +61,7 @@ h2 {
   margin: auto;
   width: 420px;
   border-radius: 12px;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  box-shadow: 0 4px 15px rgba(51, 53, 52, 0.15);
 }
 
 .form input {
